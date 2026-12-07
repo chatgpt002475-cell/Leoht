@@ -108,12 +108,12 @@
       { url: "https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=1200&q=80", tag: "Couple Moments", title: "Traditional Telugu Attire" },
       { url: "https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=1200&q=80", tag: "Floral Ceiling", title: "Jasmine & Lotus Canopy" },
       { url: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1200&q=80", tag: "Evening Reception", title: "Chandelier & Fairy Lights" },
-      { url: "https://images.unsplash.com/photo-1545232979-fbf68fe9c132?auto=format&fit=crop&w=1200&q=80", tag: "Lawn & Open Air", title: "Coastal Beachside Setup" },
+      { url: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1200&q=80", tag: "Lawn & Open Air", title: "Coastal Beachside Setup" },
       { url: "https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=1200&q=80", tag: "Haldi & Sangeet", title: "Vibrant Marigold Celebration" }
     ],
     "venues": [
       { url: "https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1200&q=80", tag: "Grand Hall Interior", title: "Central AC Kalyana Mandapam" },
-      { url: "https://images.unsplash.com/photo-1545232979-fbf68fe9c132?auto=format&fit=crop&w=1200&q=80", tag: "Lawn & Open Air", title: "Grand Riverfront Lawns" },
+      { url: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1200&q=80", tag: "Lawn & Open Air", title: "Grand Riverfront Lawns" },
       { url: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80", tag: "Mandap View", title: "Elevated Stage & Muhurtham Area" },
       { url: "https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=1200&q=80", tag: "Lighting & Decor", title: "Crystal Chandelier Grandeur" },
       { url: "https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=1200&q=80", tag: "Dining & Buffet Area", title: "Traditional Plantain Leaf Hall" },
@@ -298,6 +298,8 @@
     
     const pageTitle = document.getElementById('directory-page-title');
     if (pageTitle) pageTitle.textContent = `${titleCategory} in ${locText}`;
+
+    document.title = `${titleCategory} in ${locText} - Price, Reviews & Portfolios | Vowora`;
 
     const breadcrumb = document.getElementById('breadcrumb-category');
     if (breadcrumb) breadcrumb.textContent = `${titleCategory} in ${locText}`;
@@ -945,14 +947,14 @@
                 <div class="absolute top-0 right-0 bg-[#e72e76] text-white text-[9px] font-bold uppercase tracking-wider px-3 py-0.5 rounded-bl">Most Popular</div>
                 <div class="flex items-center justify-between mb-2">
                   <h5 class="font-bold text-sm text-gray-900">🥇 Royal Telugu Grand Package</h5>
-                  <span class="text-xs font-bold text-[#e72e76]">Decor Starting ${v.priceRange.decorStartingFee || '₹1,80,000'}</span>
+                  <span class="text-xs font-bold text-[#e72e76]">${v.priceRange.decorStartingFee || 'Decor starting ₹1,80,000'}</span>
                 </div>
                 <p class="text-xs text-gray-600 mb-3">Complete end-to-end management from Pelli Kuthuru / Haldi to Grand Reception.</p>
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-gray-600">
                   <div class="flex items-center gap-1.5"><span class="text-emerald-500 font-bold">✓</span> Traditional Lotus & Jasmine floral mandap</div>
                   <div class="flex items-center gap-1.5"><span class="text-emerald-500 font-bold">✓</span> Complete sound, truss, and ambient stage lighting</div>
                   <div class="flex items-center gap-1.5"><span class="text-emerald-500 font-bold">✓</span> Vedic Purohit & Nadaswaram troupe coordination</div>
-                  <div class="flex items-center gap-1.5"><span class="text-emerald-500 font-bold">✓</span> VIP guest hospitality & reception reception desk</div>
+                  <div class="flex items-center gap-1.5"><span class="text-emerald-500 font-bold">✓</span> VIP guest hospitality & welcome desk</div>
                 </div>
               </div>
             </div>
